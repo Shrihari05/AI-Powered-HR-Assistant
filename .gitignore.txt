@@ -1,0 +1,24 @@
+# API keys and environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Chroma vector database
+nestle_chroma_db/
+chroma_db/
+
+# Local data
+data/*.pdf
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
